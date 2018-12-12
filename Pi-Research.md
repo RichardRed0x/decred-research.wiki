@@ -1,0 +1,2 @@
+This [repository](https://github.com/RichardRed0x/pi-research) contains R code to extract comment and comment vote data from the Politeia repository, and some analyses of that data. It also has some ticket voting analysis scripts/graphs/write-ups based on the data gathered using @s_ben's [piparser](https://github.com/s-ben/piparser/) python script for processing vote data and obtaining timestamps for when votes were committed in Politeia journals.
+
