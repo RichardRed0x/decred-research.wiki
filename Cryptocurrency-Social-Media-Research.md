@@ -1,3 +1,5 @@
+This project is effectively shelved due to lack of interest. If you find some interesting avenue to explore let us know and maybe it can be re-animated.
+
 [Politeia discussion](https://proposals.decred.org/proposals/5d9cfb07aefb338ba1b74f97de16ee651beabc851c7f2b5f790bd88aea23b3cb/comments/2)
 
 @richardred's exploratory work on Reddit is in [this repository](https://github.com/RichardRed0x/analysis/).
