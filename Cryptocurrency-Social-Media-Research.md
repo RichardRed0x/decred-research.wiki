@@ -15,3 +15,4 @@ Other:
 * https://chainshuttle.com/
 * https://coinsocialstory.com/ (shared [on r/decred](https://www.reddit.com/r/decred/comments/8r2kt9/decred_is_rising/))
 * http://www.bittsanalytics.com/ analyzes "sentiment" ([Twitter](https://twitter.com/Meta_Alpha), shared on [r/decred](https://www.reddit.com/r/decred/comments/7vqaty/nice_sentiment_uptick_on_decred_based_on_our/))
+* https://thetie.io/coin-detail/DCR.X "Developed in partnership with [Social Market Analytics](http://www.socialmarketanalytics.com/) using proprietary predictive sentiment metrics trusted by the world's leading financial firms."
