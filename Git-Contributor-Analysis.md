@@ -9,7 +9,8 @@
 * [mgechev/github-contributors-list](https://github.com/mgechev/github-contributors-list) - Node.js script, which outputs all the contributors for given open GitHub project.
 * [ejwa/gitinspector](https://github.com/ejwa/gitinspector) - statistical analyzer for Git repositories (from [chat](https://matrix.to/#/!vGasNHFXqjoEWUBTIi:decred.org/$154524761246441PNiTm:decred.org)).
 * [erikbern/git-of-theseus](https://github.com/erikbern/git-of-theseus) - analyze how a Git repo grows over time. (from [chat](https://matrix.to/#/!vGasNHFXqjoEWUBTIi:decred.org/$154524792546445AEiCa:decred.org)).
-* [gharchive.org](https://www.gharchive.org/) (from [chat](https://matrix.to/#/!vGasNHFXqjoEWUBTIi:decred.org/$154838472616878HBhEx:decred.org))
+* [gharchive.org](https://www.gharchive.org/) (from [chat](https://matrix.to/#/!vGasNHFXqjoEWUBTIi:decred.org/$154838472616878HBhEx:decred.org)) - has full data on public GitHub events, also accessible through [Google BigQuery](https://www.gharchive.org/#bigquery). This [repository](https://github.com/RichardRed0x/github-bq) has analysis of Decred repositories (and their forks) based on data pulled from the github archive through BigQuery. 
+
 
 Other:
 
